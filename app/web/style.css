@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; font: 1rem/1.55 system-ui, sans-serif; }
+body { max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem; }
+h1 { font-size: 1.65rem; line-height: 1.2; }
+label { display: block; font-weight: 600; }
+button, select, textarea { font: inherit; }
+button, select { padding: .45rem .65rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.25rem; }
+#start { background: #244cc4; color: #fff; border: 1px solid #244cc4; border-radius: .35rem; }
+#start:disabled { opacity: .55; }
+textarea { box-sizing: border-box; display: block; width: 100%; margin-top: .25rem; padding: .6rem; }

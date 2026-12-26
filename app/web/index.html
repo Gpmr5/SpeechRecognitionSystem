@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JARVIS · Микрофон</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/microphone.js"></script>
+</head>
+<body>
+  <main data-speech-standalone>
+    <h1>Микрофоноос текст болгох</h1>
+    <label for="language">Ярианы хэл</label>
+    <select id="language">
+      <option value="mn">Монгол</option>
+      <option value="en">Англи</option>
+    </select>
+    <div class="actions">
+      <button id="start" type="button">Бичих</button>
+      <button id="stop" type="button" disabled>Дуусгах</button>
+      <button id="cancel" type="button" disabled>Цуцлах</button>
+    </div>
+    <p id="status" role="status" data-state="idle">Бичихэд бэлэн.</p>
+    <label for="transcript">Танисан текст</label>
+    <textarea id="transcript" rows="6" readonly></textarea>
+  </main>
+</body>
+</html>

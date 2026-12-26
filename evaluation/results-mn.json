@@ -1,0 +1,522 @@
+{
+  "language": "mn",
+  "device": "cpu",
+  "compute_type": "int8",
+  "runs": [
+    {
+      "model": "base",
+      "vad": true,
+      "model_load_seconds": 0.409,
+      "summary": {
+        "clips": 6,
+        "reference_words": 121,
+        "word_errors": 121,
+        "wer_percent": 100.0,
+        "audio_seconds": 70.42,
+        "recognition_seconds": 35.7,
+        "real_time_factor": 0.507
+      },
+      "by_category": {
+        "clean": {
+          "clips": 2,
+          "reference_words": 24,
+          "word_errors": 24,
+          "wer_percent": 100.0,
+          "audio_seconds": 15.48,
+          "recognition_seconds": 11.549,
+          "real_time_factor": 0.746
+        },
+        "mixed": {
+          "clips": 1,
+          "reference_words": 32,
+          "word_errors": 32,
+          "wer_percent": 100.0,
+          "audio_seconds": 18.34,
+          "recognition_seconds": 11.543,
+          "real_time_factor": 0.629
+        },
+        "noise": {
+          "clips": 1,
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 0.532,
+          "real_time_factor": 0.078
+        },
+        "terms": {
+          "clips": 2,
+          "reference_words": 55,
+          "word_errors": 55,
+          "wer_percent": 100.0,
+          "audio_seconds": 29.76,
+          "recognition_seconds": 12.075,
+          "real_time_factor": 0.406
+        }
+      },
+      "cases": [
+        {
+          "id": "pyramids",
+          "category": "clean",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 4.341,
+          "status": "ok",
+          "hypothesis": "Pérami tutir tursutititiharotach poot Lanz worried pérami tutikir tursubetk."
+        },
+        {
+          "id": "science",
+          "category": "terms",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 32,
+          "word_errors": 32,
+          "wer_percent": 100.0,
+          "audio_seconds": 14.82,
+          "recognition_seconds": 11.124,
+          "status": "ok",
+          "hypothesis": "ежде patter通りはあの 話を強く観察して 動物と misfoustation canti faal liсь では 前陣ス分合地者や 四体し者と 肩の種類を 強調のなにsurŞ태を守るとき心の仕事が見えない"
+        },
+        {
+          "id": "casablanca",
+          "category": "terms",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 23,
+          "word_errors": 23,
+          "wer_percent": 100.0,
+          "audio_seconds": 14.94,
+          "recognition_seconds": 0.951,
+          "status": "ok",
+          "hypothesis": "Maracagin sultan, tozhatik darao ibadian elitar, Daikin versin bugut, Tint hortanye baatota versin ispanye uttacid, Inhatut, kazablan kagisyneri kukce."
+        },
+        {
+          "id": "fleurs-dev-1",
+          "category": "clean",
+          "speaker": "FLEURS dev (male)",
+          "reference_words": 14,
+          "word_errors": 14,
+          "wer_percent": 100.0,
+          "audio_seconds": 8.64,
+          "recognition_seconds": 7.208,
+          "status": "ok",
+          "hypothesis": "アマゾン 文字あるむがつらとろがんにおりとるくて 自信で仮剿をするのにもろんよ"
+        },
+        {
+          "id": "pyramids-noisy",
+          "category": "noise",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 0.532,
+          "status": "ok",
+          "hypothesis": "30°C 60°C 30°C"
+        },
+        {
+          "id": "pyramids-jfk",
+          "category": "mixed",
+          "speaker": "FLEURS test (male) + JFK",
+          "reference_words": 32,
+          "word_errors": 32,
+          "wer_percent": 100.0,
+          "audio_seconds": 18.34,
+          "recognition_seconds": 11.543,
+          "status": "ok",
+          "hypothesis": "せせまず ちょっと 家のなさしが 知恵をca、という 全世界に知恵をいけね いかがずから 誰も 世灰を願って強烈 particularly 我も 男性の影響に せせてください 最後が いよく 気が付けたい こちらと 分施ように Toruzégos de Sartre, Ohio NASTERN"
+        }
+      ]
+    },
+    {
+      "model": "base",
+      "vad": false,
+      "model_load_seconds": 0.409,
+      "summary": {
+        "clips": 6,
+        "reference_words": 121,
+        "word_errors": 131,
+        "wer_percent": 108.26,
+        "audio_seconds": 70.42,
+        "recognition_seconds": 40.507,
+        "real_time_factor": 0.575
+      },
+      "by_category": {
+        "clean": {
+          "clips": 2,
+          "reference_words": 24,
+          "word_errors": 34,
+          "wer_percent": 141.67,
+          "audio_seconds": 15.48,
+          "recognition_seconds": 5.297,
+          "real_time_factor": 0.342
+        },
+        "mixed": {
+          "clips": 1,
+          "reference_words": 32,
+          "word_errors": 32,
+          "wer_percent": 100.0,
+          "audio_seconds": 18.34,
+          "recognition_seconds": 0.741,
+          "real_time_factor": 0.04
+        },
+        "noise": {
+          "clips": 1,
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 0.495,
+          "real_time_factor": 0.072
+        },
+        "terms": {
+          "clips": 2,
+          "reference_words": 55,
+          "word_errors": 55,
+          "wer_percent": 100.0,
+          "audio_seconds": 29.76,
+          "recognition_seconds": 33.973,
+          "real_time_factor": 1.142
+        }
+      },
+      "cases": [
+        {
+          "id": "pyramids",
+          "category": "clean",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 4.479,
+          "status": "ok",
+          "hypothesis": "Kermitutir, tursutir, harotach poot, lanswurim kermitutikir, tursunbetk."
+        },
+        {
+          "id": "science",
+          "category": "terms",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 32,
+          "word_errors": 32,
+          "wer_percent": 100.0,
+          "audio_seconds": 14.82,
+          "recognition_seconds": 23.382,
+          "status": "ok",
+          "hypothesis": "ŐŐŐňŊŝŋŜŇŋŁŋŋŁňōřŋůŋŵņŋŚřŋŋřňŋŋŚŅŵŁŚŰŋ� homeless وحدач يسخ kötيтиrieg وحدач ت confiscate ஒ wart throne varsa ننظر airborne فقط ولا الفilingual"
+        },
+        {
+          "id": "casablanca",
+          "category": "terms",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 23,
+          "word_errors": 23,
+          "wer_percent": 100.0,
+          "audio_seconds": 14.94,
+          "recognition_seconds": 10.591,
+          "status": "ok",
+          "hypothesis": "6.8% 6.9 % 6.92% 6.지무� Jah 8.92% 6.92% 6.9% 6.9% 6.92% 6.92% 6. Bastard"
+        },
+        {
+          "id": "fleurs-dev-1",
+          "category": "clean",
+          "speaker": "FLEURS dev (male)",
+          "reference_words": 14,
+          "word_errors": 24,
+          "wer_percent": 171.43,
+          "audio_seconds": 8.64,
+          "recognition_seconds": 0.818,
+          "status": "ok",
+          "hypothesis": "Ama-san, Mun-zai-ramu-gatsura-doro-gami-doro-guntai, Dixi-de-ram-gim-or-gim-or-gim-or-gim-or-gim-or-gim."
+        },
+        {
+          "id": "pyramids-noisy",
+          "category": "noise",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 0.495,
+          "status": "ok",
+          "hypothesis": "30°C 20°C 40°C"
+        },
+        {
+          "id": "pyramids-jfk",
+          "category": "mixed",
+          "speaker": "FLEURS test (male) + JFK",
+          "reference_words": 32,
+          "word_errors": 32,
+          "wer_percent": 100.0,
+          "audio_seconds": 18.34,
+          "recognition_seconds": 0.741,
+          "status": "ok",
+          "hypothesis": "پیرامی تو تیر توستی ہر وطخ پوڑ ننز ورین پیرامی تو تیقرخ توستی بیٹک"
+        }
+      ]
+    },
+    {
+      "model": "small",
+      "vad": true,
+      "model_load_seconds": 0.382,
+      "summary": {
+        "clips": 6,
+        "reference_words": 121,
+        "word_errors": 139,
+        "wer_percent": 114.88,
+        "audio_seconds": 70.42,
+        "recognition_seconds": 175.185,
+        "real_time_factor": 2.488
+      },
+      "by_category": {
+        "clean": {
+          "clips": 2,
+          "reference_words": 24,
+          "word_errors": 24,
+          "wer_percent": 100.0,
+          "audio_seconds": 15.48,
+          "recognition_seconds": 53.193,
+          "real_time_factor": 3.436
+        },
+        "mixed": {
+          "clips": 1,
+          "reference_words": 32,
+          "word_errors": 33,
+          "wer_percent": 103.12,
+          "audio_seconds": 18.34,
+          "recognition_seconds": 28.573,
+          "real_time_factor": 1.558
+        },
+        "noise": {
+          "clips": 1,
+          "reference_words": 10,
+          "word_errors": 22,
+          "wer_percent": 220.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 28.342,
+          "real_time_factor": 4.144
+        },
+        "terms": {
+          "clips": 2,
+          "reference_words": 55,
+          "word_errors": 60,
+          "wer_percent": 109.09,
+          "audio_seconds": 29.76,
+          "recognition_seconds": 65.076,
+          "real_time_factor": 2.187
+        }
+      },
+      "cases": [
+        {
+          "id": "pyramids",
+          "category": "clean",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 25.737,
+          "status": "ok",
+          "hypothesis": "dieta"
+        },
+        {
+          "id": "science",
+          "category": "terms",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 32,
+          "word_errors": 32,
+          "wer_percent": 100.0,
+          "audio_seconds": 14.82,
+          "recognition_seconds": 32.817,
+          "status": "ok",
+          "hypothesis": "Աև � esqueḵ Cheekalga ,icht administrative position ag Mistake Ա֋ Sumowakha , respectively general Ա։ waves d waist Աև Աommy ԱԻăm ԱԻнять�ԱԽ ԱԻԼ byT Dragon ondern�ք 될 경牌"
+        },
+        {
+          "id": "casablanca",
+          "category": "terms",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 23,
+          "word_errors": 28,
+          "wer_percent": 121.74,
+          "audio_seconds": 14.94,
+          "recognition_seconds": 32.259,
+          "status": "ok",
+          "hypothesis": "nd � divid long  meg  Phys Мар Tex frogacağım  28   𝘪𝘢𝘳𝘁 𝘢𝘵𝘪𝘴𝘦ilon Consultant Mere pharlas x 5  𝘤𝘦𝘰𝘵𝘳 𝘴𝘰 𝘢𝘳𝘦𝘣 stitching 𝘤𝘧 𝘰𝘷𝘢𝘷𝘃𝘅 and  𝘭𝘶𝘭𝘯𝘶𝘯𝘶 𝘮𝘰𝘳𝘦𝘢𝘢𝘺𝘭𝘬𝘰 𝘷𝘰𝘯𝘯𝘶𝘜𝘴 𝘹𝘀𝘵 𝘰𝘯."
+        },
+        {
+          "id": "fleurs-dev-1",
+          "category": "clean",
+          "speaker": "FLEURS dev (male)",
+          "reference_words": 14,
+          "word_errors": 14,
+          "wer_percent": 100.0,
+          "audio_seconds": 8.64,
+          "recognition_seconds": 27.456,
+          "status": "ok",
+          "hypothesis": "Ḝᵕᶤᶉᶺ ᵕᵃ ᶜᵒᶉ� Rothen Inc."
+        },
+        {
+          "id": "pyramids-noisy",
+          "category": "noise",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 10,
+          "word_errors": 22,
+          "wer_percent": 220.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 28.342,
+          "status": "ok",
+          "hypothesis": "Please, let me see the side stark map for the map for my interest shooting పాక్త ఉర్ప్తలబ Qing"
+        },
+        {
+          "id": "pyramids-jfk",
+          "category": "mixed",
+          "speaker": "FLEURS test (male) + JFK",
+          "reference_words": 32,
+          "word_errors": 33,
+          "wer_percent": 103.12,
+          "audio_seconds": 18.34,
+          "recognition_seconds": 28.573,
+          "status": "ok",
+          "hypothesis": "Pər āmЁτιidän �cesit 來 ðir dursi ndiz ṭi hā 점 ṣip ṣigha rafta ṣlungen zūr ām bells ya ranges m forte. And so my fellow Americans asthma my fellow Americans Ask not what your country can do for you Ask what you can do for you country Ask what you can do for your country"
+        }
+      ]
+    },
+    {
+      "model": "small",
+      "vad": false,
+      "model_load_seconds": 0.382,
+      "summary": {
+        "clips": 6,
+        "reference_words": 121,
+        "word_errors": 139,
+        "wer_percent": 114.88,
+        "audio_seconds": 70.42,
+        "recognition_seconds": 217.927,
+        "real_time_factor": 3.095
+      },
+      "by_category": {
+        "clean": {
+          "clips": 2,
+          "reference_words": 24,
+          "word_errors": 40,
+          "wer_percent": 166.67,
+          "audio_seconds": 15.48,
+          "recognition_seconds": 59.304,
+          "real_time_factor": 3.831
+        },
+        "mixed": {
+          "clips": 1,
+          "reference_words": 32,
+          "word_errors": 32,
+          "wer_percent": 100.0,
+          "audio_seconds": 18.34,
+          "recognition_seconds": 29.064,
+          "real_time_factor": 1.585
+        },
+        "noise": {
+          "clips": 1,
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 32.25,
+          "real_time_factor": 4.715
+        },
+        "terms": {
+          "clips": 2,
+          "reference_words": 55,
+          "word_errors": 57,
+          "wer_percent": 103.64,
+          "audio_seconds": 29.76,
+          "recognition_seconds": 97.309,
+          "real_time_factor": 3.27
+        }
+      },
+      "cases": [
+        {
+          "id": "pyramids",
+          "category": "clean",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 27.722,
+          "status": "ok",
+          "hypothesis": "ទ ὁ ឌἱ ᄰ ឰẍក ieważ ὁ �úde ្៘ែ ្៑"
+        },
+        {
+          "id": "science",
+          "category": "terms",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 32,
+          "word_errors": 34,
+          "wer_percent": 106.25,
+          "audio_seconds": 14.82,
+          "recognition_seconds": 65.563,
+          "status": "ok",
+          "hypothesis": "වහිි්කා ඇක sąහ් මිතුටු තිකිසමකය් අපෙ දපරුක්තොතින් අබා මි මුක්තා පා මිවුස්තය් එප එදු වීපයි ​ inois x  Hahahahha ügen"
+        },
+        {
+          "id": "casablanca",
+          "category": "terms",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 23,
+          "word_errors": 23,
+          "wer_percent": 100.0,
+          "audio_seconds": 14.94,
+          "recognition_seconds": 31.746,
+          "status": "ok",
+          "hypothesis": "zeigt  Including the incident where Marate MarwGe fian Solta, St. Sola's Father"
+        },
+        {
+          "id": "fleurs-dev-1",
+          "category": "clean",
+          "speaker": "FLEURS dev (male)",
+          "reference_words": 14,
+          "word_errors": 30,
+          "wer_percent": 214.29,
+          "audio_seconds": 8.64,
+          "recognition_seconds": 31.582,
+          "status": "ok",
+          "hypothesis": "వాటాన మం఑ియరి మాసిలాన ఆచికారానినికానిమాని తిల౪లానికి వాని మరిల౾నికి ఆినిందరం."
+        },
+        {
+          "id": "pyramids-noisy",
+          "category": "noise",
+          "speaker": "FLEURS test (male)",
+          "reference_words": 10,
+          "word_errors": 10,
+          "wer_percent": 100.0,
+          "audio_seconds": 6.84,
+          "recognition_seconds": 32.25,
+          "status": "ok",
+          "hypothesis": ", , , , , , , , , , , , , ,"
+        },
+        {
+          "id": "pyramids-jfk",
+          "category": "mixed",
+          "speaker": "FLEURS test (male) + JFK",
+          "reference_words": 32,
+          "word_errors": 32,
+          "wer_percent": 100.0,
+          "audio_seconds": 18.34,
+          "recognition_seconds": 29.064,
+          "status": "ok",
+          "hypothesis": "ෆවල්ුවඅක්ට්මට කීක්බාව undertaking වන්තියියිලත්ව වන්තුය්මට වන්ව Kai Insp. protective අරYourign වශ෋තියියක්ව ematic beauty"
+        }
+      ]
+    }
+  ],
+  "manifest": "cases-mn.json",
+  "models": {
+    "base": {
+      "source": "Systran/faster-whisper-base",
+      "revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66"
+    },
+    "small": {
+      "source": "trenchstravy/faster-whisper-small-int8",
+      "revision": "172b3af35dbb7f160ebdf63c0287b73b8e7525e1"
+    }
+  }
+}

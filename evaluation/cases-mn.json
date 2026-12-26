@@ -1,0 +1,52 @@
+[
+  {
+    "id": "pyramids",
+    "audio": "audio/pyramids.wav",
+    "reference": "Пирамидууд дээр дүрслэлийг харуулах бөгөөд янз бүрийн пираминуудыг гэрэлтүүлсэн байдаг.",
+    "category": "clean",
+    "speaker": "FLEURS test (male)",
+    "source_id": "10004504842788937788.wav"
+  },
+  {
+    "id": "science",
+    "audio": "audio/science.wav",
+    "reference": "Энэ нь гэвч ганц зүйл биш боловч туршилт явуулах, туршилт гэдэг бол асуулт асууж, ажиглалт хийн, мөн шинжлэх ухааны судалгааг зааварчлах замаар нэг эсвэл илүү олон боломжит таамаглалыг ялган хасах туршилт юм.",
+    "category": "terms",
+    "speaker": "FLEURS test (male)",
+    "source_id": "10015936363308776303.wav"
+  },
+  {
+    "id": "casablanca",
+    "audio": "audio/casablanca.wav",
+    "reference": "Мороккогийн султан тус хотыг Дару И-Бадя нэрээр дахин барьсан бөгөөд тэнд хуралдааны баазуудаа барьсан Испаний худалдаачид энэ хотод Касабланка гэсэн нэрийг өгчээ.",
+    "category": "terms",
+    "speaker": "FLEURS test (male)",
+    "source_id": "10033386781925078488.wav"
+  },
+  {
+    "id": "fleurs-dev-1",
+    "audio": "audio/fleurs-dev-1.wav",
+    "reference": "Амазон мөн зарим газраа зургаан миль хүртэл өргөнтэй, дэлхий дээрх хамгийн өргөн мөрөн юм.",
+    "category": "clean",
+    "speaker": "FLEURS dev (male)",
+    "source_id": "10006407814778220908.wav"
+  },
+  {
+    "id": "pyramids-noisy",
+    "audio": "audio/pyramids-noisy.wav",
+    "reference": "Пирамидууд дээр дүрслэлийг харуулах бөгөөд янз бүрийн пираминуудыг гэрэлтүүлсэн байдаг.",
+    "category": "noise",
+    "speaker": "FLEURS test (male)",
+    "source_id": "10004504842788937788.wav",
+    "derivative": "10 dB white noise, seed 9"
+  },
+  {
+    "id": "pyramids-jfk",
+    "audio": "audio/pyramids-jfk.wav",
+    "reference": "Пирамидууд дээр дүрслэлийг харуулах бөгөөд янз бүрийн пираминуудыг гэрэлтүүлсэн байдаг. And so my fellow Americans ask not what your country can do for you ask what you can do for your country",
+    "category": "mixed",
+    "speaker": "FLEURS test (male) + JFK",
+    "source_id": "10004504842788937788.wav + jfk.wav",
+    "derivative": "Mongolian clip then English clip separated by 0.5 s"
+  }
+]

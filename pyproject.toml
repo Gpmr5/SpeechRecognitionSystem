@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-speech-recognition"
+version = "0.1.0"
+description = "Local multilingual speech recognition for JARVIS"
+requires-python = ">=3.11"
+dependencies = ["av>=11,<20", "faster-whisper>=1.2,<2", "numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+jarvis-speech = "app.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+app = ["web/*.html", "web/*.css", "web/*.js"]
